@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "..\\ChatServer\\ChatServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\ChatClient\\ChatClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
